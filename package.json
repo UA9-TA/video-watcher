@@ -1,0 +1,9 @@
+{
+  "name": "video-watcher",
+  "version": "1.0.0",
+  "description": "MCP server that lets AI agents watch and understand video files",
+  "scripts": {
+    "start": "python3 server.py",
+    "watch": "python3 cli.py watch"
+  }
+}

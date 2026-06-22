@@ -1,0 +1,36 @@
+# Secrets and environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# VideoWatcher runtime files
+.cache/
+vw_proc_*/
+vw_dl_*/
+vw_download_*/
+
+# Media and report artifacts (local-only)
+*report.html
+*.html
+*.mp4
+*.mov
+*.avi
+*.webm
+*.mkv
+*.wav
+*.jpg
+*.png
+summary.md
+out.md
+out.json
